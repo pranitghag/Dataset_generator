@@ -1,0 +1,179 @@
+`{
+  "data": [
+    {
+      "Customer Name": "John Doe",
+      "Number of Products Bought": 5,
+      "Total Compensation": 5000,
+      "Trust Value Percentage": 85,
+      "Churn Probability": 10
+    },
+    {
+      "Customer Name": "Jane Smith",
+      "Number of Products Bought": 3,
+      "Total Compensation": 3000,
+      "Trust Value Percentage": 90,
+      "Churn Probability": 5
+    },
+    {
+      "Customer Name": "Bob Johnson",
+      "Number of Products Bought": 2,
+      "Total Compensation": 2000,
+      "Trust Value Percentage": 80,
+      "Churn Probability": 15
+    },
+    {
+      "Customer Name": "Alice Brown",
+      "Number of Products Bought": 4,
+      "Total Compensation": 4000,
+      "Trust Value Percentage": 88,
+      "Churn Probability": 8
+    },
+    {
+      "Customer Name": "Mike Davis",
+      "Number of Products Bought": 6,
+      "Total Compensation": 6000,
+      "Trust Value Percentage": 92,
+      "Churn Probability": 3
+    },
+    {
+      "Customer Name": "Emma Taylor",
+      "Number of Products Bought": 1,
+      "Total Compensation": 1000,
+      "Trust Value Percentage": 76,
+      "Churn Probability": 22
+    },
+    {
+      "Customer Name": "Noah Lee",
+      "Number of Products Bought": 7,
+      "Total Compensation": 7000,
+      "Trust Value Percentage": 95,
+      "Churn Probability": 2
+    },
+    {
+      "Customer Name": "Olivia Martin",
+      "Number of Products Bought": 8,
+      "Total Compensation": 8000,
+      "Trust Value Percentage": 98,
+      "Churn Probability": 1
+    },
+    {
+      "Customer Name": "Liam White",
+      "Number of Products Bought": 9,
+      "Total Compensation": 9000,
+      "Trust Value Percentage": 99,
+      "Churn Probability": 0.5
+    },
+    {
+      "Customer Name": "Isabella Jenkins",
+      "Number of Products Bought": 10,
+      "Total Compensation": 10000,
+      "Trust Value Percentage": 100,
+      "Churn Probability": 0
+    },
+    {
+      "Customer Name": "Logan Harris",
+      "Number of Products Bought": 2,
+      "Total Compensation": 2000,
+      "Trust Value Percentage": 80,
+      "Churn Probability": 15
+    },
+    {
+      "Customer Name": "William Walker",
+      "Number of Products Bought": 3,
+      "Total Compensation": 3000,
+      "Trust Value Percentage": 90,
+      "Churn Probability": 5
+    },
+    {
+      "Customer Name": "Ava Miller",
+      "Number of Products Bought": 4,
+      "Total Compensation": 4000,
+      "Trust Value Percentage": 88,
+      "Churn Probability": 8
+    },
+    {
+      "Customer Name": "Ethan Kim",
+      "Number of Products Bought": 5,
+      "Total Compensation": 5000,
+      "Trust Value Percentage": 85,
+      "Churn Probability": 10
+    },
+    {
+      "Customer Name": "Mia Flores",
+      "Number of Products Bought": 6,
+      "Total Compensation": 6000,
+      "Trust Value Percentage": 92,
+      "Churn Probability": 3
+    },
+    {
+      "Customer Name": "Noah Parker",
+      "Number of Products Bought": 7,
+      "Total Compensation": 7000,
+      "Trust Value Percentage": 95,
+      "Churn Probability": 2
+    },
+    {
+      "Customer Name": "Sophia Russell",
+      "Number of Products Bought": 8,
+      "Total Compensation": 8000,
+      "Trust Value Percentage": 98,
+      "Churn Probability": 1
+    },
+    {
+      "Customer Name": "Oliver Brown",
+      "Number of Products Bought": 9,
+      "Total Compensation": 9000,
+      "Trust Value Percentage": 99,
+      "Churn Probability": 0.5
+    },
+    {
+      "Customer Name": "Morgan White",
+      "Number of Products Bought": 10,
+      "Total Compensation": 10000,
+      "Trust Value Percentage": 100,
+      "Churn Probability": 0
+    },
+    {
+      "Customer Name": "Alexander Taylor",
+      "Number of Products Bought": 1,
+      "Total Compensation": 1000,
+      "Trust Value Percentage": 76,
+      "Churn Probability": 22
+    },
+    {
+      "Customer Name": "Charlotte Harris",
+      "Number of Products Bought": 2,
+      "Total Compensation": 2000,
+      "Trust Value Percentage": 80,
+      "Churn Probability": 15
+    },
+    {
+      "Customer Name": "George Martin",
+      "Number of Products Bought": 3,
+      "Total Compensation": 3000,
+      "Trust Value Percentage": 90,
+      "Churn Probability": 5
+    },
+    {
+      "Customer Name": "Georgiana Jenkins",
+      "Number of Products Bought": 4,
+      "Total Compensation": 4000,
+      "Trust Value Percentage": 88,
+      "Churn Probability": 8
+    },
+    {
+      "Customer Name": "Thomas Lee",
+      "Number of Products Bought": 5,
+      "Total Compensation": 5000,
+      "Trust Value Percentage": 85,
+      "Churn Probability": 10
+    }
+  ],
+  "meta": {
+    "version": 1.0,
+    "language": "json",
+    "description": "Cybersecurity company dataset",
+    "fields": ["Customer Name", "Number of Products Bought", "Total Compensation", "Trust Value Percentage", "Churn Probability"],
+    "source": "Generated data"
+  }
+}`

@@ -1,0 +1,116 @@
+Here is a JSON dataset for a cybersecurity company:
+
+```
+{
+  "company_name": "CyberGuard",
+  "data": [
+    {
+      "customer_name": "John Smith",
+      "num_products_bought": 5,
+      "total_compensation": 5000.00,
+      "trust_value_percentage": 85.20,
+      "churn_probability": 12.50
+    },
+    {
+      "customer_name": "Emily Johnson",
+      "num_products_bought": 3,
+      "total_compensation": 2000.00,
+      "trust_value_percentage": 90.15,
+      "churn_probability": 9.25
+    },
+    {
+      "customer_name": "Michael Davis",
+      "num_products_bought": 7,
+      "total_compensation": 7000.00,
+      "trust_value_percentage": 92.50,
+      "churn_probability": 8.75
+    },
+    {
+      "customer_name": "Sarah Lee",
+      "num_products_bought": 2,
+      "total_compensation": 1000.00,
+      "trust_value_percentage": 88.30,
+      "churn_probability": 14.50
+    },
+    {
+      "customer_name": "Robert Harris",
+      "num_products_bought": 10,
+      "total_compensation": 12000.00,
+      "trust_value_percentage": 91.20,
+      "churn_probability": 6.75
+    },
+    {
+      "customer_name": "Jessica White",
+      "num_products_bought": 4,
+      "total_compensation": 1800.00,
+      "trust_value_percentage": 89.40,
+      "churn_probability": 10.50
+    },
+    {
+      "customer_name": "Kevin Martin",
+      "num_products_bought": 6,
+      "total_compensation": 4000.00,
+      "trust_value_percentage": 90.60,
+      "churn_probability": 11.25
+    },
+    {
+      "customer_name": "Rebecca Brown",
+      "num_products_bought": 1,
+      "total_compensation": 500.00,
+      "trust_value_percentage": 91.80,
+      "churn_probability": 16.50
+    },
+    {
+      "customer_name": "Richard Hall",
+      "num_products_bought": 8,
+      "total_compensation": 9000.00,
+      "trust_value_percentage": 96.10,
+      "churn_probability": 4.75
+    },
+    {
+      "customer_name": "Lauren Taylor",
+      "num_products_bought": 9,
+      "total_compensation": 14000.00,
+      "trust_value_percentage": 92.80,
+      "churn_probability": 3.50
+    },
+    {
+      "customer_name": "James Scott",
+      "num_products_bought": 12,
+      "total_compensation": 20000.00,
+      "trust_value_percentage": 94.20,
+      "churn_probability": 2.75
+    },
+    {
+      "customer_name": "Maria Rodriguez",
+      "num_products_bought": 11,
+      "total_compensation": 18000.00,
+      "trust_value_percentage": 93.40,
+      "churn_probability": 3.10
+    },
+    {
+      "customer_name": "Brian Anderson",
+      "num_products_bought": 5,
+      "total_compensation": 3500.00,
+      "trust_value_percentage": 88.50,
+      "churn_probability": 13.25
+    },
+    {
+      "customer_name": "Christine Jenkins",
+      "num_products_bought": 7,
+      "total_compensation": 6000.00,
+      "trust_value_percentage": 95.10,
+      "churn_probability": 1.90
+    },
+    {
+      "customer_name": "Daniel Russell",
+      "num_products_bought": 6,
+      "total_compensation": 3200.00,
+      "trust_value_percentage": 92.40,
+      "churn_probability": 5.30
+    }
+  ]
+}
+```
+
+Enteries: 20

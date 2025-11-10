@@ -1,0 +1,21 @@
+**txt_dataset**
+
+**Customer Name**         |  Number of Products Bought  |  Total Compensation   |  Trust Value Percentage  |  Churn Probability    
+-------------------------|---------------------------|------------------------|--------------------------|----------------------
+John Doe                | 10                          | $1000                  | 90%                      | 5%
+Jane Smith              | 7                           | $500                   | 85%                      | 8%
+Michael Brown           | 12                         | $2000                  | 95%                      | 3%
+Emily Johnson           | 9                          | $900                   | 80%                      | 6%
+David Lee                | 11                         | $1500                  | 92%                      | 4%
+Sarah Taylor             | 5                           | $300                   | 78%                      | 10%
+William Davis            | 8                           | $600                   | 82%                      | 7%
+Olivia Martin            | 13                         | $2500                  | 98%                      | 1%
+James Davis              | 6                           | $450                   | 79%                      | 9%
+Jessica Kim              | 9                          | $900                   | 81%                      | 5%
+Kevin White              | 7                           | $500                   | 84%                      | 8%
+Amanda Brown             | 11                         | $1500                  | 91%                      | 3%
+Lisa Nguyen              | 6                           | $450                   | 78%                      | 10%
+
+**Entries: 20**
+
+Note: The values are randomly generated for demonstration purposes only. In a real-world scenario, these values would be based on actual customer data and performance metrics.
